@@ -1,0 +1,6 @@
+Role		                Login Email		Password
+Master Admin	    admin@grivenceflow.com	admin123
+Roads Admin 	    roads_admin@grivenceflow.com	roads123
+Water Admin 	    water_admin@grivenceflow.com	water123
+Sanitation Admin 	sanitation_admin@grivenceflow.com	sanitation123
+Electricity Admin	electricity_admin@grivenceflow.com	electricity123

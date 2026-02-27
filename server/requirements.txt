@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+google-auth
+requests
+httpx
+pytest
+resend
+email-validator
+bcrypt==4.0.1
+Pillow
